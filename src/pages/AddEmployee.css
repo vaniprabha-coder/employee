@@ -1,0 +1,116 @@
+.add-employee-container {
+  padding: 40px;
+  max-width: 700px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f5ff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Heading update: black color */
+.add-employee-container h2 {
+  color: #000000; /* <-- black */
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  margin-bottom: 25px;
+  color: #5a5a5a;
+}
+
+.employee-form .form-group {
+  margin-bottom: 20px;
+}
+
+.employee-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #4b2e83;
+}
+
+.employee-form input,
+.employee-form select {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1.5px solid #d1c4e9;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.employee-form input:focus,
+.employee-form select:focus {
+  outline: none;
+  border-color: #7e57c2;
+  box-shadow: 0 0 5px rgba(126,87,194,0.3);
+}
+
+/* Calendar Icon */
+.date-picker-group .date-input-wrapper {
+  position: relative;
+}
+
+.date-picker-group input[type="date"] {
+  padding-right: 40px;
+}
+
+.date-picker-group .calendar-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-size: 18px;
+}
+
+/* Buttons */
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.submit-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #7e57c2;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #5e35b1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(126,87,194,0.2);
+}
+
+/* Back button style */
+.back-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1.5px solid #d1c4e9;
+  background-color: #ffffff;
+  color: #4b2e83;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #f3f0ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(126,87,194,0.2);
+}
+/* Photo preview */
+.photo-preview img {
+  object-fit: cover;
+  border: 2px solid #d1c4e9;
+}

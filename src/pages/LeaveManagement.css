@@ -1,0 +1,113 @@
+.leave-page {
+  padding: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.leave-page h2 {
+  color: #4b2e83;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.leave-page p {
+  color: #5a5a5a;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* Add Leave Form Card */
+.leave-form-card {
+  background: #f3f0ff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.leave-form-card h3 {
+  margin-bottom: 20px;
+  color: #4b2e83;
+}
+
+.leave-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.leave-form input,
+.leave-form select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #d1c4e9;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #333;
+  flex: 1 1 180px;
+}
+
+.leave-form button {
+  background-color:#4b2e83;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1 1 100%;
+  transition: all 0.3s ease;
+}
+
+.leave-form button:hover {
+  background-color: #5e35b1;
+  box-shadow: 0 4px 12px rgba(126, 87, 194, 0.4);
+}
+
+/* Table Card */
+.leave-table-card {
+  background:  #4b2e83;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leave-table th,
+.leave-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e0d4ff;
+}
+
+.leave-table th {
+  background-color:  white;
+  color: #4b2e83;
+  font-weight: 600;
+}
+
+.leave-table tr:hover {
+  background-color:  #9e8db6;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+/* Calendar style input */
+.date-picker {
+  color: #000;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* remove typing cursor & add calendar icon look */
+.date-picker::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0) brightness(0);
+}

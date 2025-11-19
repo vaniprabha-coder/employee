@@ -1,0 +1,82 @@
+/* Intro Section */
+.intro-section {
+  width: 100%;
+  padding: 60px 20px;
+  background-color: #f5f5f5; /* light background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 1200px;
+  gap: 40px;
+  opacity: 0;
+  animation: fadeIn 1s forwards; /* fade-in effect on load */
+}
+
+/* Image */
+.intro-image img {
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Image hover effect */
+.intro-image img:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Text */
+.intro-text {
+  max-width: 600px;
+}
+
+.intro-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Text hover / jump effect */
+.intro-text h2:hover {
+  transform: translateY(-5px) scale(1.05);
+  color: #4b0082;
+}
+
+.intro-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+  transition: transform 0.3s ease;
+}
+
+/* Paragraph hover effect */
+.intro-text p:hover {
+  transform: translateY(-3px);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .intro-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-image img {
+    width: 80%;
+  }
+}

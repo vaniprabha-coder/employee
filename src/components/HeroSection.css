@@ -1,0 +1,53 @@
+.modules-section {
+  padding: 40px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.modules-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4b0082; /* lavender shade */
+  margin-bottom: 30px;
+}
+
+.modules-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.module-card {
+  background-color: #f3f0ff; /* light lavender */
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-5px);
+}
+
+.module-icon {
+  font-size: 40px;
+  color: #4b0082;;
+  margin-bottom: 10px;
+}
+
+.module-card h3 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.module-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+
+
+
+
+

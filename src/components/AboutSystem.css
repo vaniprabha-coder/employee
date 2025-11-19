@@ -1,0 +1,51 @@
+.about-section {
+  background-color: #f9f9ff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.05);
+  border: 1px solid #d8c7f3;
+}
+
+.about-section h2 {
+  color: #4b0082;
+  margin-bottom: 15px;
+}
+
+.about-section p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.feature-list li {
+  color: #4b0082;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.learn-more-btn {
+  background-color: #4b0082;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.learn-more-btn:hover {
+  background-color: #3a0066;
+}

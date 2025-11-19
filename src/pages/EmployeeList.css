@@ -1,0 +1,146 @@
+A.employee-list-container {
+  padding: 20px;
+  background: #9c7171;
+}
+
+.employee-list-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000;  /* black heading */
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.employee-table th,
+.employee-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  color: #000; /* black text */
+}
+
+.employee-table th {
+  background-color: #e0e0e0; /* light gray */
+  color: #000; /* black heading text */
+}
+
+.employee-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.employee-table tr:hover {
+  background-color: #eaf4fc;
+  transition: 0.3s;
+}
+
+
+
+
+
+.employee-list-container {
+  padding: 20px;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.employee-table th,
+.employee-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.edit-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #0056b3;
+}
+
+.edit-form {
+  margin-top: 20px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #ccc;
+}
+
+.form-group input {
+  margin: 5px;
+  padding: 8px;
+  width: 180px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+.save-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #1e7e34;
+}
+
+
+
+.employee-list-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.employee-list-heading {
+  color: #000; /* ✅ Black heading */
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.add-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.add-btn:hover {
+  background-color: #0056b3;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.employee-table th,
+.employee-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.employee-table th {
+  background-color: #f2f2f2;
+}

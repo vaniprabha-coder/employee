@@ -1,0 +1,87 @@
+.report-page {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.report-page h2 {
+  color: #000000; /* black heading */
+  font-size: 48px; /* perusa font */
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.report-page p {
+  color: #5a5a5a;
+  font-size: 16px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Table Card */
+.table-card {
+  background: #ffffff; /* white box */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow-x: auto;
+  color: #000000; /* box kulla text black */
+}
+
+/* Table */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.report-table th,
+.report-table td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.report-table th {
+  background-color: #f3f0ff;
+  color: #000000; /* header black */
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.report-table td {
+  color: #000000; /* cells black */
+  font-weight: 600;
+}
+
+/* Table row hover effect */
+.report-table tr:hover {
+  background-color: #f0e6ff; /* subtle highlight */
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+/* Chart Card */
+.chart-card {
+  background: #ffffff; /* white box */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin-top: 30px;
+  color: #000000; /* chart text black */
+}
+
+/* Chart axis labels */
+.recharts-cartesian-axis-tick-value {
+  font-weight: 600 !important;
+  fill: #000000 !important; /* axis labels black */
+}
+
+/* Tooltip text inside chart */
+.recharts-tooltip-label,
+.recharts-tooltip-item-name,
+.recharts-tooltip-item-value {
+  fill: #000000 !important; /* tooltip black */
+}

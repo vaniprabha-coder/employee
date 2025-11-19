@@ -1,0 +1,133 @@
+.attendance-page {
+  padding: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.attendance-page h2 {
+  color: #4b2e83;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.attendance-page p {
+  color: #5a5a5a;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+/* Back Button */
+.form-buttons {
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1.5px solid #d1c4e9;
+  background-color: #ffffff;
+  color: #4b2e83;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #f3f0ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(126,87,194,0.2);
+}
+
+/* Table Card */
+.attendance-table-card {
+  background:#816da8;;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(176, 5, 5, 0.05);
+  overflow-x: auto;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e0d4ff;
+}
+
+.attendance-table th {
+  background-color: #f3f0ff;
+  color: #4b2e83;
+  font-weight: 600;
+  text-align: center;
+}
+
+.attendance-table td {
+  text-align: center;
+  font-size: 14px;
+  color: white;
+}
+
+.attendance-table tr:hover {
+  background-color:  #9e8db6;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+/* Dropdown styling */
+.attendance-table select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1.5px solid #d1c4e9;
+  font-size: 14px;
+  background-color: #ffffff;
+  cursor: pointer;
+  color: #333;
+}
+
+.attendance-table select:focus {
+  outline: none;
+  border-color: #7e57c2;
+  box-shadow: 0 0 5px rgba(126, 87, 194, 0.4);
+}
+
+/* Date Picker */
+.date-picker {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333; /* Label text color */
+}
+
+.date-picker label {
+  font-weight: 600;
+  color: #000; /* Label black */
+}
+
+.date-picker input[type="date"] {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #75729f;
+  font-size: 16px;
+  color: #000; /* Date text black */
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.date-picker input[type="date"]:focus {
+  border-color: #2C3E50;
+  box-shadow: 0 0 8px rgba(44, 62, 80, 0.3);
+  outline: none;
+}
+
+.date-picker input[type="date"]:hover {
+  border-color: #2C3E50;
+  background-color: #a78d8d;
+}

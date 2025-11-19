@@ -1,0 +1,96 @@
+.shift-container {
+  padding: 30px;
+  background: #a19ab9;
+  min-height: 100vh;
+}
+
+.shift-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4b2e83; /* Lavender dark */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.shift-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.shift-table th {
+  background: #d6c7f5;
+  color: #2c1654;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.shift-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.dropdown {
+  padding: 6px 8px;
+  border: 1px solid #b39ddb;
+  border-radius: 6px;
+  background: #f3e8ff;
+  color: #2c1654;
+  font-weight: 500;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn.swap {
+  background: #9575cd;
+  color: white;
+}
+
+.btn.swap:hover {
+  background: #7e57c2;
+}
+
+.btn.extend {
+  background: #ba68c8;
+  color: white;
+}
+
+.btn.extend:hover {
+  background: #9c27b0;
+}
+.calendar-input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  color: black;
+  background-color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calendar-input:hover {
+  border-color: #666;
+}
+
+
+
+
